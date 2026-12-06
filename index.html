@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#170d18">
+  <title>Our Little World ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div class="eyebrow">A PRIVATE PLACE FOR TWO</div>
+      <h1>Our Little World <span>♡</span></h1>
+      <p class="subtitle">Lawa <span>♥</span> Louiza</p>
+      <div class="distance">
+        <div><strong>Sulaymaniyah</strong><small>Kurdistan</small></div>
+        <span class="line">2,876 km&nbsp; ♡</span>
+        <div><strong>Tyumen</strong><small>Russia</small></div>
+      </div>
+    </header>
+
+    <section id="auth-panel" class="card auth-card">
+      <h2>Welcome home ♡</h2>
+      <p class="muted">Log in to see your shared memories.</p>
+      <form id="auth-form">
+        <label>Email<input id="email" type="email" autocomplete="email" required placeholder="Your email address"></label>
+        <label>Password<input id="password" type="password" autocomplete="current-password" required placeholder="Your password"></label>
+        <button class="primary" type="submit" id="login-btn">Log in</button>
+      </form>
+      <p class="auth-note">Your two accounts must be created and approved by the site owner before you can use the private space.</p>
+      <p id="auth-message" class="message" role="status"></p>
+    </section>
+
+    <section id="app-panel" hidden>
+      <div class="toolbar">
+        <p id="signed-in-as" class="muted"></p>
+        <button id="logout-btn" class="quiet">Log out</button>
+      </div>
+      <section class="card composer">
+        <h2>Add a memory ♡</h2>
+        <form id="post-form">
+          <label>Write something<textarea id="post-text" rows="3" maxlength="2000" placeholder="A little moment worth keeping..."></textarea></label>
+          <label>Add a photo (optional)<input id="photo" type="file" accept="image/*"></label>
+          <button class="primary" type="submit" id="post-btn">Save memory</button>
+        </form>
+        <p id="post-message" class="message" role="status"></p>
+      </section>
+      <section class="memories">
+        <h2>Your memories</h2>
+        <div id="feed" class="feed"><p class="muted">Loading your memories...</p></div>
+      </section>
+    </section>
+    <footer>Made with love, across 2,876 km. ♡</footer>
+  </main>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
